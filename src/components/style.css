@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0f172a;
+}
+
+.book-card {
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    background-color:#F8FAFC;
+    margin: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: all 0.3s ;
+    
+}
+
+.book-card:hover{
+    transform: scale(1.05);
+}
+
+.book-cover{
+    width: 100%;
+}
+
+.book-details{
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+}
+
+.book-title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+
+.book-author{
+    border-bottom: 2px solid black;
+}
+
+.book-description{
+    color: #777;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+}
+.book-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-heading{
+    color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+
+.search{
+    color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    margin: 20px;
+    padding: 20px;
+    gap: 10px;
+}
+
+
+.search-input{
+    width: 300px;
+    height: 35px;
+    border:none;
+    border-radius: 10px;
+    box-shadow: 0 4 6 rgba(0,0,0,0.5);
+    transition: all 2s;
+    cursor: pointer;
+    
+}
+
+:placeholder-shown{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-input:active{
+    transform: scale(1.20);
+}

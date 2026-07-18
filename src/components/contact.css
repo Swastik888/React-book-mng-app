@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contact_no{
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}

@@ -1,0 +1,13 @@
+.container{
+    margin: 100px;
+    padding: 100px;
+    border: 1px solid white;
+    color: white;
+}
+
+.btn{
+    margin: 40px;
+    width: 100px;
+    height: 60px;
+    cursor: pointer;
+}
